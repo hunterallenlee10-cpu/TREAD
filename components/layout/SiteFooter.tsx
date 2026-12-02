@@ -110,6 +110,13 @@ export function SiteFooter() {
             </a>{" "}
             venture.
           </p>
+          <p>
+            Built and operated by{" "}
+            <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" className="thread-footer-link underline underline-offset-4">
+              Lee Enterprises Unlimited
+            </a>
+            .
+          </p>
         </div>
       </div>
     </footer>
